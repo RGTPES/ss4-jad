@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.queueTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-03-11T06:39:24" hostname="LENOVO-RTX8000" time="0.024">
+  <properties/>
+  <testcase name="trienkhai()" classname="org.example.queueTest" time="0.014"/>
+  <testcase name="peek()" classname="org.example.queueTest" time="0.001"/>
+  <testcase name="pull()" classname="org.example.queueTest" time="0.001"/>
+  <testcase name="push()" classname="org.example.queueTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
